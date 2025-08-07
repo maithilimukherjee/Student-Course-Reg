@@ -41,6 +41,3 @@ Mathematics
 Modify `Main.java` to add more students, courses, or registrations as needed.
 
 ---
-
-**Author:** Your Name  
-**License:** MIT (or your preferred
