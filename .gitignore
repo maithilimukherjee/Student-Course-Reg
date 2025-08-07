@@ -1,0 +1,6 @@
+# Ignore all class files
+*.class
+
+# Ignore directories created by Java compilers
+/bin/
+/out/
